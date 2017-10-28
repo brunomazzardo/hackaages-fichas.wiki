@@ -28,6 +28,11 @@ Consiste em dois ou mais jogadores que possuem um conjunto de cartas e um númer
 
 ![teste](https://github.com/brunomazzardo/hackaages-fichas/blob/master/imagens/01.login.tela.inicial.01.png?raw=true)
 
+* **Tela de Criar/Entrar na sala:
+
+![teste](https://github.com/brunomazzardo/hackaages-fichas/blob/master/imagens/02.login.geral.tela.entrada.png?raw=true)
+
+![teste](https://github.com/brunomazzardo/hackaages-fichas/blob/master/imagens/02.login.geral.tela.entrada.01.png?raw=true)
 
 
 

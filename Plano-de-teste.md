@@ -1,4 +1,4 @@
-Plano de Teste
+**Plano de Teste**
 
 CT.01 - Validar UI da tela de login
 

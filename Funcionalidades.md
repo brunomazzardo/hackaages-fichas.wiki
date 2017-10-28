@@ -17,3 +17,7 @@ Na tela de "Configuração de sala", será exibido o campo para informar o nome 
 * **Tela de seleciona o vencedor:**
 
 Na tela "Selecionar o Vencedor", deverá permitir ao administrador da sala selecionar o vencedor da rodada. Será exibido os avatares dos jogadores que permitirá a seleção do jogador ou jogadores vencedor(es) para a divisão das fichas.
+
+* **Tela de logoff:**
+
+Na tela de logoff, será possível o usuário efetuar a saída do app.

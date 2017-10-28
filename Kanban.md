@@ -6,8 +6,8 @@
 
 * **2º Sprint:**
 
-![teste](https://github.com/brunomazzardo/hackaages-fichas/blob/master/imagens/01.kanban.inicial.png?raw=true)
+![teste](https://github.com/brunomazzardo/hackaages-fichas/blob/master/imagens/01.kanban.inicial.jpg?raw=true)
 
 * **3º Sprint:**
 
-![teste](https://github.com/brunomazzardo/hackaages-fichas/blob/master/imagens/02.kanban.inicial.png?raw=true)
+![teste](https://github.com/brunomazzardo/hackaages-fichas/blob/master/imagens/02.kanban.inicial.jpg?raw=true)

@@ -34,6 +34,20 @@ Consiste em dois ou mais jogadores que possuem um conjunto de cartas e um númer
 
 ![teste](https://github.com/brunomazzardo/hackaages-fichas/blob/master/imagens/02.login.geral.tela.entrada.01.png?raw=true)
 
+* **Tela de Configuração de sala:
+
+![teste](https://github.com/brunomazzardo/hackaages-fichas/blob/master/imagens/03.config.tela.sala.png?raw=true)
+
+![teste](https://github.com/brunomazzardo/hackaages-fichas/blob/master/imagens/03.config.tela.sala.01.png?raw=true)
+
+* **Tela de Jogo (Admin/Players):
+
+![teste](https://github.com/brunomazzardo/hackaages-fichas/blob/master/imagens/04.tela.jogo.admin.player.png?raw=true)
+
+![teste](https://github.com/brunomazzardo/hackaages-fichas/blob/master/imagens/04.tela.jogo.admin.player.01.png?raw=true)
+
+
+
 
 
 

@@ -1,4 +1,4 @@
-Projeto My Chips - MC
+## Projeto My Chips - MC
 
 # Introdução
 ## Objetivos

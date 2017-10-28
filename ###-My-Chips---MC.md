@@ -1,5 +1,3 @@
-### My Chips - MC
-
 # Introdução
 -- Atualmente o *poker* é um dos jogos mais jogados no mundo, podendo ser jogado por diversão ou profissionalmente.
 Consiste em dois ou mais jogadores que possuem um conjunto de cartas e um número de fichas que são usadas para realizar apostas em um monte central da mesa. Para auxiliar os jogadores no gerenciamento destas fichas surgiu a ideia de criar o app. 
@@ -12,6 +10,7 @@ Consiste em dois ou mais jogadores que possuem um conjunto de cartas e um númer
 
 ## Gerenciamento do Projeto
 -- Aceito como gerenciador de task o 'Trello' e o 'Github' para gerenciamento dos códigos fontes do projeto.
+
 
 
 

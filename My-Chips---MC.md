@@ -1,19 +1,19 @@
 **Introdução**
 
--- Atualmente o *poker* é um dos jogos mais jogados no mundo, podendo ser jogado por diversão ou profissionalmente.
+Atualmente o *poker* é um dos jogos mais jogados no mundo, podendo ser jogado por diversão ou profissionalmente.
 Consiste em dois ou mais jogadores que possuem um conjunto de cartas e um número de fichas que são usadas para realizar apostas em um monte central da mesa. Para auxiliar os jogadores no gerenciamento destas fichas surgiu a ideia de criar o app. 
 
 **Objetivos**
 
--- O objetivo do projeto é desenvolver um app que auxilie os jogadores de *poker* no gerenciamento de fichas em jogos presenciais.
+O objetivo do projeto é desenvolver um app que auxilie os jogadores de *poker* no gerenciamento de fichas em jogos presenciais.
 
 **Concepção do Projeto**
 
--- A equipe decidiu que a melhor forma de iniciar seria realizar uma reunião para aplicar os conceitos de Design Thinking, analisando as melhores soluções possíveis para o problema, levantando os requisitos, analisando os problemas futuros relacionados a implementação e ideias de protótipos de telas. 
+A equipe decidiu que a melhor forma de iniciar seria realizar uma reunião para aplicar os conceitos de Design Thinking, analisando as melhores soluções possíveis para o problema, levantando os requisitos, analisando os problemas futuros relacionados a implementação e ideias de protótipos de telas. 
 
 **Gerenciamento do Projeto**
 
--- Aceito como gerenciador de task o 'Trello' e o 'Github' para gerenciamento dos códigos fontes do projeto.
+Aceito como gerenciador de task o 'Trello' e o 'Github' para gerenciamento dos códigos fontes do projeto.
 
 
 
